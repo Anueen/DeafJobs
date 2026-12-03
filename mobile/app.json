@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "DeafJobs",
+    "slug": "deafjobs",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/Images/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./src/assets/Images/adaptive-icon.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./src/assets/Images/icon.png"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./src/assets/Images/logo.png",
+          "imageWidth": 155,
+          "resizeMode": "contain",
+          "backgroundColor": "#FFFFFF"
+        }
+      ],
+      "expo-secure-store"
+    ]
+  }
+}
